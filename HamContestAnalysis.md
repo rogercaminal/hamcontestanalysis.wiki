@@ -12,7 +12,7 @@ hamcontestanalysis dashboard contest-analysis
 
 This command runds an API that can be viewed in http://localhost:8050/.
 
-# Helping functions
+# Code snippets
 
 ## Load data
 
@@ -46,3 +46,5 @@ from hamcontestanalysis.data.rbn.storage_source import ReverseBeaconRawDataSourc
 data_from_custom_date = ReverseBeaconRawDataSource(year=2024, mode="cw", dates=[date(2024, 4, 23)]).load()
 data_from_contest = ReverseBeaconRawDataSource(year=2023, mode="cw", contest="cqww").load()
 ```
+
+## Plots
